@@ -1,0 +1,35 @@
+Annotations:
+works similar like class extends basically
+
+
+***in application.properties:
+we can change the server as well
+by server.port= port no.
+
+like In jsx - we write tags but behind the scenes - it works like js
+
+In jsp servlet- extends then doget and dopost
+for that in rest- RestController
+--> it can work as both rest and soap controller
+
+@SpringbootApplication
+@RestController --> It tells Spring that the class will handle HTTP requests and return data (not views).
+@RequestMapping
+
+Even if we dont write setter and just getters it will work just fine but at the time of updation,
+it wont work because setters aren't added
+
+
+if in any request mapping a collection of data is retruning then the data format will be json. --> more like SOAP
+but if its methods, returns text format. --> in string format.
+
+
+for connection string generation in mongodb-->
+
+-go to
+
+
+** repository interface extending interface named mongoRepository.
+the issue with class implementing interface is the we have to inherit and override all of the methods. so we
+created topicRepository as interface.
+
